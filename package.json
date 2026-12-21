@@ -1,0 +1,50 @@
+{
+  "name": "netops-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NetOps Lab: an interactive ISP corporate service assurance simulator. NOC dashboard, MRTG graphs, incident drills, MikroTik/Huawei/Windows terminal, Winbox, subnetting and networking fundamentals in one browser page.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mubashshir Amin (https://github.com/mubashshiramin)",
+  "homepage": "https://mubashshiramin.github.io/netops-lab/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mubashshiramin/netops-lab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mubashshiramin/netops-lab/issues"
+  },
+  "keywords": [
+    "network-simulator",
+    "noc",
+    "isp",
+    "mikrotik",
+    "routeros",
+    "huawei-vrp",
+    "subnetting",
+    "mrtg",
+    "networking",
+    "training"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs src",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "lint": "npm run lint:html && npm run lint:format",
+    "lint:html": "html-validate src/index.html",
+    "lint:format": "prettier --check .",
+    "format": "prettier --write .",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "playwright test",
+    "screenshots": "node scripts/screenshots.mjs",
+    "check": "npm run lint && npm test && npm run build && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "html-validate": "^11.30.0",
+    "prettier": "^3.10.3"
+  }
+}

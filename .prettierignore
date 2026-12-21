@@ -1,0 +1,7 @@
+# The app is a single hand-tuned HTML file; html-validate checks it instead.
+src/index.html
+dist/
+node_modules/
+package-lock.json
+playwright-report/
+test-results/

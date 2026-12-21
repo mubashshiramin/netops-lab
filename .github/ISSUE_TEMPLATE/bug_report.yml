@@ -1,0 +1,28 @@
+name: Bug report
+description: Something in the simulator behaves wrongly or breaks
+labels: [bug]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Section
+      description: Which part of NetOps Lab (dashboard, terminal, Winbox, drills, MRTG, IPv4, Learn)?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open Terminal\n2. Connect to Apex Garments\n3. Run /ip route print"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual behaviour
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS
